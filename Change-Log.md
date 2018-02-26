@@ -1,3 +1,9 @@
+## Unreleased changes
+### taj/revise-tests
+* New: Migrate to Visual Studio 2017.
+* New: Revised integration tests.
+* New: Added documentation about publishing a release.
+
 ## Version 1.3.1
 * Fix: Change `Context` in `MessageRequest` to `dynamic`.
 
