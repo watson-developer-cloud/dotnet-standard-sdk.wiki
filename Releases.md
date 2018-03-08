@@ -1,3 +1,5 @@
+The following tasks should be completed before publishing a release. Track the progress of the release by copying and pasting the tasks below into an issue for the release.
+
 * Update `artifacts` in `appveyor.yml` if there is a new service abstraction.
 * Merge all to develop
 * Branch to rc-[version] `rc-1.0.0`
