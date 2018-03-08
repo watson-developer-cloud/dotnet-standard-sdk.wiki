@@ -8,7 +8,7 @@ The following tasks should be completed before publishing a release. Track the p
 * Update dependencies and nuget badge in readme files to updated version (Nuget badge is the first line of the readme, search for `dependencies` for the dependency version)
 * Update `PROJECT_NUMBER` in `Doxyfile` to current version
 * Update `SDK_VERSION` in `src/IBM.WatsonDeveloperCloud/Constants.cs`
-* Update version and dependencies in all `project.json` files (ignore `lock.json` files). I do this manually by searching the entire solution for the last version and changing to the current version in case some dependency has a version overlap.
+* Update version and dependencies in all `.csproj` files. I do this manually by searching the entire solution for the last version and changing to the current version in case some dependency has a version overlap.
 * PR to merge `rc` branch to `master`
 * Publish release. This should tag release using format `v1.3.0`. This will trigger a build and update [documentation](https://watson-developer-cloud.github.io/dotnet-standard-sdk/). If the release build fails in AppVeyor, rebuild commit.
 * PR to merge `rc` branch to `development`
