@@ -3,7 +3,7 @@ The following tasks should be completed before publishing a release. Track the p
 * Update `artifacts` in `appveyor.yml` if there is a new service abstraction.
 * Merge all to develop
 * Branch to rc-[version] `rc-1.0.0`
-* Draft release with version in the format of `v1.3.0` targeting Master. Standard release should be named using the format `Watson Developer Cloud .NET Standard SDK v1.3.0`
+* Draft release with version in the format of `v1.3.0` targeting 'master'. Standard release should be named using the format `Watson Developer Cloud .NET Standard SDK v1.3.0`
 * Update changelog
 * Update dependencies and nuget badge in readme files to updated version (Nuget badge is the first line of the readme, search for `dependencies` for the dependency version)
 * Update `PROJECT_NUMBER` in `Doxyfile` to current version
