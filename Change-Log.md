@@ -1,4 +1,7 @@
 ## Unreleased changes
+### regenerate-sdk
+* New: Regenerate all services using latest code generator & templates.
+
 ### taj/revise-tests
 * New: Migrate to Visual Studio 2017.
 * New: Revised integration tests.
