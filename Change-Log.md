@@ -1,8 +1,8 @@
 ## Version 2.0.0
 _2018-03-09_
-* New: Regenerate all services using latest code generator & templates.
+* Breaking Change: Migrate to Visual Studio 2017.
+* Breaking Change: Regenerate all services using latest code generator & templates.
 * New: Generate Natural Language Classifier service.
-* New: Migrate to Visual Studio 2017.
 * New: Revised integration tests.
 * New: Added documentation about publishing a release.
 * New: Generate Speech to Text service.
