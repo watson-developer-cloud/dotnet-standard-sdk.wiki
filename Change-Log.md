@@ -1,12 +1,11 @@
 ## Unreleased changes
-### regenerate-sdk
 * New: Regenerate all services using latest code generator & templates.
-
-### taj/revise-tests
+* New: Generate Natural Language Classifier service.
 * New: Migrate to Visual Studio 2017.
 * New: Revised integration tests.
 * New: Added documentation about publishing a release.
 * New: Generate Speech to Text service.
+* New: Generate Text to Speech service.
 
 ## Version 1.3.1
 * Fix: Change `Context` in `MessageRequest` to `dynamic`.
