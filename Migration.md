@@ -1,7 +1,9 @@
 # .NET Standard SDK v2.0.0 Release Migration Guide:
 This guide will help you migrate from v1.3.1 to v2.0.0 of the .NET Standard SDK by highlighting the major changes. 
 
-v2.0.0 of the .NET Standard SDK is migrated to Visual Studio 2017 and the source project can be used in Visual Studio Mac. Also, each service of the SDK is programmatically generated. First-time generated services include `Speech to Text`, `Text to Speech`, `Visual Recognition` and `Natural Language Classifier`. 
+v2.0.0 of the .NET Standard SDK is migrated to Visual Studio 2017 and the source project can be used in Visual Studio Mac. 
+Also, each service of the SDK is programmatically generated. First-time generated services include `Speech to Text`, 
+`Text to Speech`, `Visual Recognition` and `Natural Language Classifier`. Version date constants have been removed.
 
 # Speech to Text
 - `GetModels()` is replaced with `ListModels()`.
