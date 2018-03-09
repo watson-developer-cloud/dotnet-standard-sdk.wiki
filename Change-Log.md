@@ -1,4 +1,5 @@
-## Unreleased changes
+## Version 2.0.0
+_2018-03-09_
 * New: Regenerate all services using latest code generator & templates.
 * New: Generate Natural Language Classifier service.
 * New: Migrate to Visual Studio 2017.
@@ -8,6 +9,7 @@
 * New: Generate Text to Speech service.
 
 ## Version 1.3.1
+_2018-01-09_
 * Fix: Change `Context` in `MessageRequest` to `dynamic`.
 
 ## Version 1.3.0
