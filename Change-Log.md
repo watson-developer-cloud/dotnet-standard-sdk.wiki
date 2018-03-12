@@ -1,3 +1,6 @@
+## Unreleased changes
+* _2018-03-12_ Fixed: Text to Speech Synthesize method sends `accept` via query parameter instead of header.
+
 ## Version 2.0.0
 _2018-03-09_
 * Breaking Change: Migrate to Visual Studio 2017.
