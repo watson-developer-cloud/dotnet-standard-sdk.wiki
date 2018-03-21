@@ -1,3 +1,7 @@
+## Unreleased changes
+_2018-03-21_
+* Fixed: Added Readme for Assistant, revised service readme files to add versiondate when instantiating ([194](https://github.com/watson-developer-cloud/dotnet-standard-sdk/issues/194), [195](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/195)).
+
 ## Version 2.1.0
 _2018-03-16_
 * New: Generate Watson Assistant service.
