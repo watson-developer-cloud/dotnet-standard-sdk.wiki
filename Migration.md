@@ -10,7 +10,7 @@ First-time generated services include `Speech to Text`,
 
 Version date constants have been removed.
 
-# Speech to Text
+## Speech to Text
 - `GetModels()` is replaced with `ListModels()`.
 - `ListCustomWords()` is replaced by `ListWords()`.
 - `wordType` is a string instead of an enum.
@@ -33,7 +33,7 @@ Version date constants have been removed.
 - `ListCustomWords()` is replaced by `GetWords()`.
 - `AddCorpus()` accepts a stream instead of a byte[].
 
-# Visual Recognition
+## Visual Recognition
 - `CreateClassifier` now takes a single `CreateClassifier` object.
 - `UpdateClassifier` now takes a single `UpdateClassifier` object.
 - `status` is now an enum instead of a string.
