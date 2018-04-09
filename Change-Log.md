@@ -1,4 +1,6 @@
 ## Unreleased changes
+None
+
 ## Version 2.2.0
 _2018-04-09_
 * New: Updated Visual Recognition with Core ML support ([4181](https://zenhub.innovate.ibm.com/app/workspace/o/watson/developer-experience/issues/4181), [201](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/201)).
