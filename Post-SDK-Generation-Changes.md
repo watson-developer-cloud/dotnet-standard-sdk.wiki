@@ -30,12 +30,23 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - PersonalityInsights.cs
     - Add `using System.Collections.Gneric;` to the using statements
 
+**Speech to Text**
+- Corpora.cs
+    - Change the name of `Corpora` field to `_Corpora`
+- Word.cs
+    - Change the name of `Word` field to `_Word`
+- Words.cs
+    - Change the name of `Words` field to `_Words`
+- Add any new handwritten functionality to `ISpeechToTextServiceExtension.cs` and `SpeechToTextServiceExtension.cs`
+
 **Visual Recognition**
 - IVisualRecognitionService.cs
     - Add `using System.Collections.Gneric;` to the using statements
+    - Remove `CreateModel`, `UpdateModel` and `GetCoreMlModel` operations (they are handwritten)
 - VisualRecognitionService.cs
     - Add `using System.Collections.Gneric;` to the using statements
-    - Remove the `GetCoreMlModel` operation (it is handwritten)
+    - Remove `CreateModel`, `UpdateModel` and `GetCoreMlModel` operations (they are handwritten)
 - Classifiers.cs
     - Rename `Classifiers` field to `_Classifiers`
-- Add any new handwritten functionality to `IVisualRecognitionServiceExtension.cs` and `VisualRecognitionServiceExtension.cs` 
+- Add any new handwritten functionality to `IVisualRecognitionServiceExtension.cs` and `VisualRecognitionServiceExtension.cs`
+
