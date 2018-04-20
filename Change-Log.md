@@ -1,5 +1,6 @@
 ## Unreleased changes
-None
+_2018-04-20_
+* New: Support for custom request and response headers ([#4311](https://github.ibm.com/Watson/developer-experience/issues/4311), [#206](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/206)).
 
 ## Version 2.2.0
 _2018-04-09_
