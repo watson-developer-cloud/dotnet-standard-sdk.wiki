@@ -31,3 +31,16 @@ After generating the Watson .NET Standard SDK, the following revisions will need
     - Add `using System.Collections.Gneric;` to the using statements
 
 **Visual Recognition**
+- IVisualRecognitionService.cs
+    - Add `using System.Collections.Gneric;` to the using statements
+- VisualRecognitionService.cs
+    - Add `using System.Collections.Gneric;` to the using statements
+    - Remove the following lines from the `GetCoreMlModel` operation
+    ```
+    if(result == null)
+        result = new System.IO.Stream();
+    result.CustomData = request.CustomData;
+    ```
+- Classifiers.cs
+    - Rename `Classifiers` field to `_Classifiers`
+- Add any new handwritten functionality to `IVisualRecognitionServiceExtension.cs` and `VisualRecognitionServiceExtension.cs` 
