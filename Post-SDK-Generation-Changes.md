@@ -48,6 +48,7 @@ After generating the Watson .NET Standard SDK, the following revisions will need
           result = new System.IO.Stream();
       result.CustomData = request.CustomData;
       ```
+    - In the `Synthesize` operation, replace `request.WithHeader("Accept", accept);` with `request.WithArgument("accept", accept);`
 
 - Pronunciation.cs
     - Change the name of `Pronunciation` field to `_Pronunciation`
