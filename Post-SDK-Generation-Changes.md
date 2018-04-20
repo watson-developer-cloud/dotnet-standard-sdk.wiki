@@ -39,6 +39,29 @@ After generating the Watson .NET Standard SDK, the following revisions will need
     - Change the name of `Words` field to `_Words`
 - Add any new handwritten functionality to `ISpeechToTextServiceExtension.cs` and `SpeechToTextServiceExtension.cs`
 
+**Text to Speech**
+- TextToSpeechService.cs
+    - Add `using System.Collections.Gneric;` to the using statements
+    - Remove the following lines from the `Synthesize` operation:
+      ```
+      if(result == null)
+          result = new System.IO.Stream();
+      result.CustomData = request.CustomData;
+      ```
+
+- Pronunciation.cs
+    - Change the name of `Pronunciation` field to `_Pronunciation`
+- Word.cs
+    - Change the name of `Word` field to `_Word`
+- Voices.cs
+    - Change the name of `Voices` field to `_Voices`
+- Translation.cs
+    - Change the name of `Translation` field to `_Translation`
+- Text.cs
+    - Change the name of `Text` field to `_Text`
+- Words.cs
+    - Change the name of `Words` field to `_Words`
+
 **Visual Recognition**
 - IVisualRecognitionService.cs
     - Add `using System.Collections.Gneric;` to the using statements
