@@ -1,5 +1,6 @@
 ## Unreleased changes
-None
+_2018-04-27_
+* New: Support for IAM authentication ([#4288](https://zenhub.innovate.ibm.com/app/workspace/o/watson/developer-experience/issues/4288), [#210](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/210)).
 
 ## Version 2.2.1
 _2018-04-21_
