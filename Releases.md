@@ -13,4 +13,3 @@ The following tasks should be completed before publishing a release. Track the p
 * Publish release. This should tag release using format `v1.3.0`. This will trigger a build and update [documentation](https://watson-developer-cloud.github.io/dotnet-standard-sdk/). If the release build fails in AppVeyor, rebuild commit.
 * PR to merge `rc` branch to `development`
 * If it's a major or breaking release, on the `development` branch, revise `version` in `appveyor.yml` to the next version.
-* After release, change the `version` in the appveyor.yml so builds in appveyor display the correct version.
