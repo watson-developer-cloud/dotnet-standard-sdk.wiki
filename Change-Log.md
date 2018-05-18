@@ -1,4 +1,11 @@
 ## Unreleased changes
+_2018-05-18_
+* Regenerated SDK based on latest API definition.
+* Fixed: Added in hand written sessions methods for Speech to Text.
+* Fixed: Revised type of `Timestamps` and `WordConfidence` in `SpeechRecognitionAlternative.cs` from `List<string>` to `string[][]`
+* New: Revised tests to get credentials from our internal credential github repo.
+* Fixed: Only support IAM authentication in services who support IAM authentication.
+
 _2018-04-27_
 * New: Support for IAM authentication ([#4288](https://zenhub.innovate.ibm.com/app/workspace/o/watson/developer-experience/issues/4288), [#210](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/210)).
 
