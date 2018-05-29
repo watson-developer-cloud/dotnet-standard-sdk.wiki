@@ -10,12 +10,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - Expansions.cs
     - Refactor `Expansions` to `_Expansions`
 
-**Personality Insights**
-- IPersonalityInsights.cs
-    - Add `using System.Collections.Gneric;` to the using statements
-- PersonalityInsights.cs
-    - Add `using System.Collections.Gneric;` to the using statements
-
 **Speech to Text**
 - Corpora.cs
     - Change the name of `Corpora` field to `_Corpora`
