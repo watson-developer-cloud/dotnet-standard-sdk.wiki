@@ -12,7 +12,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 
 **Language Translator**
 - LanguageTranslatorService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
     - Change `TranslateRequest` arg name to `translateRequest`. Change the variable name in the null check and WithBody in the operation as well.
 - ILanguageTranslatorService.cs
     - Add `using System.Collections.Gneric;` to the using statements
