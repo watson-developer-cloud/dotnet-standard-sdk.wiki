@@ -10,12 +10,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - Expansions.cs
     - Refactor `Expansions` to `_Expansions`
 
-**Language Translator**
-- LanguageTranslatorService.cs
-    - Change `TranslateRequest` arg name to `translateRequest`. Change the variable name in the null check and WithBody in the operation as well.
-- ILanguageTranslatorService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
-
 **Natural Language Understanding**
 - INaturalLanguageUnderstandingService.cs
     - Add `using System.Collections.Gneric;` to the using statements
