@@ -10,6 +10,15 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - Expansions.cs
     - Refactor `Expansions` to `_Expansions`
 
+**Personality Insights**
+- PersonalityInsightsService.cs
+    - Remove the following lines from the `ProfileAsCsv` operation:
+      ```
+      if(result == null)
+          result = new System.IO.FileStream();
+      result.CustomData = restRequest.CustomData;
+      ```
+
 **Speech to Text**
 - Corpora.cs
     - Change the name of `Corpora` field to `_Corpora`
@@ -17,6 +26,8 @@ After generating the Watson .NET Standard SDK, the following revisions will need
     - Change the name of `Word` field to `_Word`
 - Words.cs
     - Change the name of `Words` field to `_Words`
+- SpeechRecognitionAlternative.cs
+    - For `Timestamps` and `WordConfidence` change the type from `List<string> to string[][]`
 - Add any new handwritten functionality to `ISpeechToTextServiceExtension.cs` and `SpeechToTextServiceExtension.cs`
 
 **Text to Speech**
@@ -27,7 +38,7 @@ After generating the Watson .NET Standard SDK, the following revisions will need
           result = new System.IO.Stream();
       result.CustomData = request.CustomData;
       ```
-    - In the `Synthesize` operation, replace `request.WithHeader("Accept", accept);` with `request.WithArgument("accept", accept);`
+    - In the `Synthesize` operation, replace `restRequest.WithHeader("Accept", accept);` with `restRequest.WithArgument("accept", accept);`
 
 - Pronunciation.cs
     - Change the name of `Pronunciation` field to `_Pronunciation`
@@ -44,10 +55,8 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 
 **Visual Recognition**
 - IVisualRecognitionService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
     - Remove `CreateModel`, `UpdateModel` and `GetCoreMlModel` operations (they are handwritten)
 - VisualRecognitionService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
     - Remove `CreateModel`, `UpdateModel` and `GetCoreMlModel` operations (they are handwritten)
 - Classifiers.cs
     - Rename `Classifiers` field to `_Classifiers`
