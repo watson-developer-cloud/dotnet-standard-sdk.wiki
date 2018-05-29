@@ -1,5 +1,7 @@
 ## Unreleased changes
-None
+_2018-05-25_
+* New: Add `SetEndpoint()` method to the service base class. This sets a flag so we can keep track if the user manually changed the service endpoint and if so will not automatically change the endpoint.
+* Fixed: Disambiguated iamUrl and serviceUrl. The iamUrl is now user configurable.
 
 ## Version 2.2.2
 _2018-05-18_
