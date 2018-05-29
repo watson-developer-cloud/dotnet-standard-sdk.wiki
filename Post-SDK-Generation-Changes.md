@@ -20,6 +20,11 @@ After generating the Watson .NET Standard SDK, the following revisions will need
       ```
 
 **Speech to Text**
+- SpeechToTextService.cs
+    - In `TrainAcousticModel()` add the following line before setting the `result`
+        ```
+        restRequest.WithArgument("force", true);
+        ```
 - Corpora.cs
     - Change the name of `Corpora` field to `_Corpora`
 - Word.cs
