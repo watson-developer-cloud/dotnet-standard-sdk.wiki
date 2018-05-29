@@ -27,7 +27,7 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - Words.cs
     - Change the name of `Words` field to `_Words`
 - SpeechRecognitionAlternative.cs
-    - For `Timestamps` and `WordConfidence` change the type from `List<string> to string[][]`
+    - For `Timestamps` and `WordConfidence` change the type from `List<string>` to `string[][]`
 - Add any new handwritten functionality to `ISpeechToTextServiceExtension.cs` and `SpeechToTextServiceExtension.cs`
 
 **Text to Speech**
