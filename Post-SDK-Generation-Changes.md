@@ -21,7 +21,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 
 **Text to Speech**
 - TextToSpeechService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
     - Remove the following lines from the `Synthesize` operation:
       ```
       if(result == null)
