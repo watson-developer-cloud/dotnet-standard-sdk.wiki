@@ -2,7 +2,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 
 **Assistant & Conversation**
 - AssistantService.cs
-    - Change `MessageRequest` arg name to `messageRequest`. Change the variable name in WithBody in the operation as well.
     - Refactor`/dialogNodes/{dialogNode}` in the operation paths to `/dialog_nodes/{dialogNode}`
 - MessageRequest.cs
     - Change `Context` in MessageRequest.cs to `dynamic`.
