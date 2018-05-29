@@ -10,12 +10,6 @@ After generating the Watson .NET Standard SDK, the following revisions will need
 - Expansions.cs
     - Refactor `Expansions` to `_Expansions`
 
-**Natural Language Understanding**
-- INaturalLanguageUnderstandingService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
-- NaturalLanguageUnderstandingService.cs
-    - Add `using System.Collections.Gneric;` to the using statements
-
 **Personality Insights**
 - IPersonalityInsights.cs
     - Add `using System.Collections.Gneric;` to the using statements
