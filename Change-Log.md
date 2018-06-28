@@ -5,7 +5,7 @@ None
 _2018-06-28_
 * Fixed: Removed SetCredential(apikey) from base service and added to Visual Recognition handwritten extension ([#255](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/255)).
 * Fixed: Updated README authentication instructions for clarity ([#254](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/254)).
-* New: Added Language Translator deprecation notice ([#253](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/253)).
+* New: Added Language Translator V2 deprecation notice ([#253](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/253)).
 
 ## Version 2.4.1
 _2018-06-20_
