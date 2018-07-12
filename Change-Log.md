@@ -1,6 +1,9 @@
 ## Unreleased changes
 None
 
+## Version 2.5.0
+* New: Added support for Credentials endpoints in Discovery.
+
 ## Version 2.4.2
 _2018-06-28_
 * Fixed: Removed SetCredential(apikey) from base service and added to Visual Recognition handwritten extension ([#255](https://github.com/watson-developer-cloud/dotnet-standard-sdk/pull/255)).
