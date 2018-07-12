@@ -2,6 +2,7 @@
 None
 
 ## Version 2.5.0
+_2018-07-12_
 * New: Added support for Credentials endpoints in Discovery.
 
 ## Version 2.4.2
