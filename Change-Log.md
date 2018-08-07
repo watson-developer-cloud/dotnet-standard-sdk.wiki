@@ -1,6 +1,10 @@
 ## Unreleased changes
 None
 
+## Version 2.6.0
+_2018-08-07_
+* New: Support for `disambiguation` and `mentions` in Assistant.
+
 ## Version 2.5.0
 _2018-07-12_
 * New: Added support for Credentials endpoints in Discovery.
