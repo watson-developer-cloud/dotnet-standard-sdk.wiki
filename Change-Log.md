@@ -1,5 +1,22 @@
 ## Unreleased changes
 None
+# [2.8.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.7.0...v2.8.0) (2018-09-13)
+
+
+### Features
+
+* Regenerated SDK ([b5e5bcb](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/b5e5bcb))
+* **credentials:** If the password begins with 'icp-' authenticate using basicauth instead of doing token exchange ([0386527](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/0386527))
+* **ICP:** Authenticate using basicauth if using TokenOptions with an icp-apikey ([2700590](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/2700590))
+* **sessions:** Removed sessions operations ([1864798](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/1864798))
+
+# [2.7.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.6.0...v2.7.0) (2018-08-15)
+
+
+### Features
+
+* **semantic-release:** Install semantic release and bumpversion in appveyor ([5ea2d64](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/5ea2d64))
+* Regenerate SDK ([07234ee](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/07234ee))
 
 ## Version 2.6.0
 _2018-08-07_
