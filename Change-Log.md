@@ -1,5 +1,15 @@
 ## Unreleased changes
 None
+
+# [2.9.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.8.0...v2.9.0) (2018-09-22)
+
+
+### Features
+
+* **Assistant V2:** Added support for Assistant V2 ([19741e0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/19741e0))
+* **SSL:** Allow self signed certificates ([8b79c44](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/8b79c44))
+
+
 # [2.8.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.7.0...v2.8.0) (2018-09-13)
 
 
