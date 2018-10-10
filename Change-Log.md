@@ -1,6 +1,13 @@
 ## Unreleased changes
 None
 
+# [2.10.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.9.0...v2.10.0) (2018-10-10)
+
+
+### Features
+
+* Regenerate SDK including new Discovery features ([f6d55f5](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/f6d55f5))
+
 # [2.9.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.8.0...v2.9.0) (2018-09-22)
 
 
