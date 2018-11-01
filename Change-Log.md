@@ -1,6 +1,14 @@
 ## Unreleased changes
 None
 
+# [2.11.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.10.0...v2.11.0) (2018-11-01)
+
+
+### Features
+
+* **ErrorFilter:** `x-global-transaction-id` and `X-DP-Watson-Tran-ID` are now included in the error message ([5fe2aa1](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/5fe2aa1))
+* Regenerated the sdk based on the latest api definitions ([ef029ce](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/ef029ce))
+
 # [2.10.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.9.0...v2.10.0) (2018-10-10)
 
 
