@@ -1,5 +1,65 @@
-## Unreleased changes
-None
+# [2.15.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.14.0...v2.15.0) (2019-02-02)
+
+
+### Bug Fixes
+
+* Manually bumpped version ([e9d1952](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/e9d1952))
+
+
+### Features
+
+* **build:** Testing semantic release and bumpversion ([69a198e](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/69a198e))
+
+
+
+
+
+# [2.14.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.13.0...v2.14.0) (2019-02-01)
+
+
+### Features
+
+* **All Services:** Added feature to automatically authenticate using ibm-credentials.env file ([e8f473e](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/e8f473e))
+
+
+
+
+
+# [2.13.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.12.0...v2.13.0) (2019-01-17)
+
+
+### Bug Fixes
+
+* **Assistant V1:** Moved disabled property from CreateDialogNode to DialogNode ([b7bb582](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/b7bb582))
+* **discovery v1:** Apply manual changes ([084a30c](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/084a30c))
+* **discovery v1:** Fixed misspelling in search status enum ([e1c2c02](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/e1c2c02))
+* **Speech to Text:** Fixed sending language model in Recognize ([449ff33](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/449ff33))
+
+
+### Features
+
+* **Errors:** Logging better error response on error ([3899862](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/3899862))
+* Regenerated SDK based on the latest API definitions ([adb54c2](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/adb54c2))
+* **Assistant V1:** Added missing `disabled` field to `CreateDialogNode` ([830daab](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/830daab))
+* **Assistant V2:** Added missing `UserDefined` field to `MessageOutput` ([41f8292](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/41f8292))
+
+
+
+
+
+# [2.12.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.11.0...v2.12.0) (2018-12-07)
+
+
+### Features
+
+* Regenerate using latest api defs including Compare and Comply support and Discovery and Natural Language Understanding features ([11694c6](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/11694c6))
+* **Compare and Comply:** Generated Compare and Comply service and write integration tests ([60bea7e](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/60bea7e))
+* **Language Translator V2:** Removed Language Translator V2 ([6266b4f](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/6266b4f))
+* **Speech to Text:** Refactor customizationId to languageCustomizationId, move customizationId to the end of the params ([57483bd](https://github.com/watson-developer-cloud/dotnet-standard-sdk/commit/57483bd))
+
+
+
+
 
 # [2.11.0](https://github.com/watson-developer-cloud/dotnet-standard-sdk/compare/v2.10.0...v2.11.0) (2018-11-01)
 
